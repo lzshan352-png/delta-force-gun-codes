@@ -1,0 +1,13 @@
+{
+  "name": "delta-force-gun-codes",
+  "version": "1.0.0",
+  "description": "三角洲行动 改枪码查询",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "parse": "node parse.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

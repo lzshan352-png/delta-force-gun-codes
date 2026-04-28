@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>三角洲行动 - 改枪码查询</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>三角洲行动</h1>
+            <p class="subtitle">改枪码查询系统</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Search -->
+        <section class="search-section">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="输入枪械名称搜索，如: M4、AKM、PKM..." autofocus>
+                <button id="searchBtn" onclick="searchGuns()">搜索</button>
+            </div>
+            <div class="filter-bar">
+                <span class="filter-label">快捷筛选:</span>
+                <div class="category-tags" id="categoryTags"></div>
+            </div>
+        </section>
+
+        <!-- Results -->
+        <section class="results-section">
+            <div class="results-header" id="resultsHeader" style="display:none;">
+                <span id="resultsCount"></span>
+            </div>
+            <div id="resultsContainer"></div>
+        </section>
+
+        <!-- Stats -->
+        <section class="stats-section" id="statsSection">
+            <div class="stat-card">
+                <span class="stat-number" id="statGuns">0</span>
+                <span class="stat-label">枪械种类</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number" id="statCodes">0</span>
+                <span class="stat-label">改枪方案</span>
+            </div>
+        </section>
+    </main>
+
+    <!-- Toast notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

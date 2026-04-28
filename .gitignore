@@ -1,0 +1,11 @@
+node_modules/
+.vs/
+Project1/
+Project1.slnx
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.db
+CopilotIndices/
+.claude/

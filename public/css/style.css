@@ -1,0 +1,379 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans SC', sans-serif;
+    background: #0a0e17;
+    color: #e0e0e0;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #0d1b2a 0%, #1b2838 50%, #0d1b2a 100%);
+    border-bottom: 2px solid #c9a84c;
+    padding: 30px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.2em;
+    color: #c9a84c;
+    letter-spacing: 6px;
+    text-shadow: 0 0 20px rgba(201, 168, 76, 0.3);
+}
+
+.subtitle {
+    color: #8899aa;
+    font-size: 0.95em;
+    margin-top: 6px;
+    letter-spacing: 2px;
+}
+
+/* Search */
+.search-section {
+    margin: 30px 0;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 14px 20px;
+    border: 2px solid #2a3a4a;
+    border-radius: 8px;
+    background: #111922;
+    color: #e0e0e0;
+    font-size: 1.05em;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.search-box input:focus {
+    border-color: #c9a84c;
+}
+
+.search-box input::placeholder {
+    color: #556677;
+}
+
+.search-box button {
+    padding: 14px 32px;
+    background: #c9a84c;
+    border: none;
+    border-radius: 8px;
+    color: #0a0e17;
+    font-size: 1em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.search-box button:hover {
+    background: #dbb95c;
+}
+
+.search-box button:active {
+    transform: scale(0.97);
+}
+
+/* Filter bar */
+.filter-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 16px;
+    flex-wrap: wrap;
+}
+
+.filter-label {
+    color: #667788;
+    font-size: 0.9em;
+    white-space: nowrap;
+}
+
+.category-tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.category-tag {
+    padding: 6px 16px;
+    border: 1px solid #2a3a4a;
+    border-radius: 20px;
+    background: transparent;
+    color: #8899aa;
+    font-size: 0.85em;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.category-tag:hover {
+    border-color: #c9a84c;
+    color: #c9a84c;
+}
+
+.category-tag.active {
+    background: #c9a84c;
+    color: #0a0e17;
+    border-color: #c9a84c;
+    font-weight: 600;
+}
+
+/* Results */
+.results-header {
+    margin: 20px 0 16px;
+    color: #8899aa;
+    font-size: 0.9em;
+}
+
+/* Gun Group */
+.gun-group {
+    margin-bottom: 24px;
+    border: 1px solid #1e2d3d;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #0f1722;
+}
+
+.gun-group-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 20px;
+    background: linear-gradient(135deg, #162436 0%, #1a2a3a 100%);
+    border-bottom: 1px solid #1e2d3d;
+    cursor: pointer;
+}
+
+.gun-group-header h2 {
+    font-size: 1.15em;
+    color: #c9a84c;
+}
+
+.gun-group-header .gun-meta {
+    font-size: 0.8em;
+    color: #667788;
+}
+
+.gun-note {
+    padding: 10px 20px;
+    background: #0d1520;
+    border-bottom: 1px solid #1a2838;
+    color: #8899aa;
+    font-size: 0.9em;
+    font-style: italic;
+}
+
+/* Code Card */
+.code-card {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    border-bottom: 1px solid #16202e;
+    transition: background 0.15s;
+    gap: 16px;
+}
+
+.code-card:last-child {
+    border-bottom: none;
+}
+
+.code-card:hover {
+    background: #13202e;
+}
+
+.code-card .mode-badge {
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-size: 0.75em;
+    font-weight: 600;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.mode-badge.feng-huo {
+    background: #8b4513;
+    color: #ffd700;
+}
+
+.mode-badge.quan-mian {
+    background: #2d5a27;
+    color: #90ee90;
+}
+
+.mode-badge.high-level {
+    background: #4a1a4a;
+    color: #ff69b4;
+}
+
+.code-card .code-text {
+    font-family: 'Courier New', monospace;
+    font-size: 0.9em;
+    color: #4fc3f7;
+    background: #0a111e;
+    padding: 4px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.15s;
+    user-select: all;
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.code-card .code-text:hover {
+    background: #162840;
+}
+
+.code-card .code-desc {
+    color: #aabbcc;
+    font-size: 0.9em;
+    flex-shrink: 0;
+    max-width: 300px;
+    text-align: right;
+}
+
+.copy-btn {
+    padding: 6px 14px;
+    background: transparent;
+    border: 1px solid #2a3a4a;
+    border-radius: 6px;
+    color: #8899aa;
+    font-size: 0.8em;
+    cursor: pointer;
+    transition: all 0.2s;
+    flex-shrink: 0;
+}
+
+.copy-btn:hover {
+    border-color: #4fc3f7;
+    color: #4fc3f7;
+    background: rgba(79, 195, 247, 0.1);
+}
+
+.copy-btn.copied {
+    border-color: #66bb6a;
+    color: #66bb6a;
+    background: rgba(102, 187, 106, 0.1);
+}
+
+/* No results */
+.no-results {
+    text-align: center;
+    padding: 60px 20px;
+    color: #556677;
+}
+
+.no-results .big-icon {
+    font-size: 3em;
+    margin-bottom: 16px;
+    opacity: 0.5;
+}
+
+.no-results p {
+    font-size: 1.1em;
+}
+
+/* Stats */
+.stats-section {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 40px 0;
+    padding: 20px;
+}
+
+.stat-card {
+    text-align: center;
+}
+
+.stat-number {
+    display: block;
+    font-size: 2em;
+    font-weight: 700;
+    color: #c9a84c;
+}
+
+.stat-label {
+    color: #667788;
+    font-size: 0.85em;
+    margin-top: 4px;
+}
+
+/* Toast */
+.toast {
+    position: fixed;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    padding: 12px 28px;
+    background: #1e2d3d;
+    color: #e0e0e0;
+    border: 1px solid #2a3a4a;
+    border-radius: 8px;
+    font-size: 0.9em;
+    opacity: 0;
+    transition: all 0.3s;
+    z-index: 1000;
+    pointer-events: none;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* Category empty states */
+.suggestion-list {
+    margin-top: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+
+.suggestion-tag {
+    padding: 8px 20px;
+    border: 1px solid #2a3a4a;
+    border-radius: 6px;
+    background: transparent;
+    color: #8899aa;
+    font-size: 0.9em;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.suggestion-tag:hover {
+    border-color: #c9a84c;
+    color: #c9a84c;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    header h1 { font-size: 1.6em; }
+    .code-card { flex-wrap: wrap; }
+    .code-card .code-desc { max-width: 100%; text-align: left; }
+    .code-card .copy-btn { width: 100%; }
+    .search-box button { padding: 14px 20px; }
+}
+
+@media (max-width: 480px) {
+    .container { padding: 0 12px; }
+    header { padding: 20px 0; }
+    header h1 { font-size: 1.3em; letter-spacing: 3px; }
+}

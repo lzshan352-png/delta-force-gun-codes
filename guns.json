@@ -1,0 +1,2742 @@
+[
+  {
+    "id": 1,
+    "gun": "AR57",
+    "fullName": "AR57突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JQQRGC01H2GMGVLN3DT1",
+    "description": "长管满改",
+    "note": "这把枪寸止打，前半个弹夹很稳，后半个弹夹起飞"
+  },
+  {
+    "id": 2,
+    "gun": "AR57",
+    "fullName": "AR57突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JNVF7001H2GMGVLN3DT1",
+    "description": "短管满改开镜腰射双修",
+    "note": "这把枪寸止打，前半个弹夹很稳，后半个弹夹起飞"
+  },
+  {
+    "id": 3,
+    "gun": "AR57",
+    "fullName": "AR57突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JO6K0001H2GMGVLN3DT1",
+    "description": "长管半改",
+    "note": "这把枪寸止打，前半个弹夹很稳，后半个弹夹起飞"
+  },
+  {
+    "id": 4,
+    "gun": "AR57",
+    "fullName": "AR57突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JO6KEG01H2GMGVLN3DT1",
+    "description": "短管半改腰射",
+    "note": "这把枪寸止打，前半个弹夹很稳，后半个弹夹起飞"
+  },
+  {
+    "id": 5,
+    "gun": "AR57",
+    "fullName": "AR57突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JO6KQ401H2GMGVLN3DT1",
+    "description": "丐版",
+    "note": "这把枪寸止打，前半个弹夹很稳，后半个弹夹起飞"
+  },
+  {
+    "id": 6,
+    "gun": "MCX LT",
+    "fullName": "MCX LT突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JS4Q7C01H2GMGVLN3DT1",
+    "description": "57w猎手枪管满改",
+    "note": ""
+  },
+  {
+    "id": 7,
+    "gun": "MCX LT",
+    "fullName": "MCX LT突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JS4Q8401H2GMGVLN3DT1",
+    "description": "50w焰魂枪管满改开镜腰射双修",
+    "note": ""
+  },
+  {
+    "id": 8,
+    "gun": "MCX LT",
+    "fullName": "MCX LT突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JS4Q8G01H2GMGVLN3DT1",
+    "description": "32w猎手枪管半改",
+    "note": ""
+  },
+  {
+    "id": 9,
+    "gun": "MCX LT",
+    "fullName": "MCX LT突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JS4Q8S01H2GMGVLN3DT1",
+    "description": "36w焰魂枪管半改",
+    "note": ""
+  },
+  {
+    "id": 10,
+    "gun": "MCX LT",
+    "fullName": "MCX LT突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JS4Q9801H2GMGVLN3DT1",
+    "description": "21w丐版",
+    "note": ""
+  },
+  {
+    "id": 11,
+    "gun": "MK47",
+    "fullName": "MK47突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JP41I001H2GMGVLN3DT1",
+    "description": "72w余烬满改高操速版",
+    "note": "这把枪秒伤很高，但是后座力很大，较为难压"
+  },
+  {
+    "id": 12,
+    "gun": "MK47",
+    "fullName": "MK47突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JP41KC01H2GMGVLN3DT1",
+    "description": "76w鏖战满改高稳定版",
+    "note": "这把枪秒伤很高，但是后座力很大，较为难压"
+  },
+  {
+    "id": 13,
+    "gun": "MK47",
+    "fullName": "MK47突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JP41KO01H2GMGVLN3DT1",
+    "description": "78w满改开镜腰射版",
+    "note": "这把枪秒伤很高，但是后座力很大，较为难压"
+  },
+  {
+    "id": 14,
+    "gun": "MK47",
+    "fullName": "MK47突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JP41L401H2GMGVLN3DT1",
+    "description": "36w半改",
+    "note": "这把枪秒伤很高，但是后座力很大，较为难压"
+  },
+  {
+    "id": 15,
+    "gun": "MK47",
+    "fullName": "MK47突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JP41LG01H2GMGVLN3DT1",
+    "description": "79w满改高射程高操速高上限高手版",
+    "note": "这把枪秒伤很高，但是后座力很大，较为难压"
+  },
+  {
+    "id": 16,
+    "gun": "KC17",
+    "fullName": "KC17突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JQQVB401H2GMGVLN3DT1",
+    "description": "53w 火控 满改",
+    "note": ""
+  },
+  {
+    "id": 17,
+    "gun": "KC17",
+    "fullName": "KC17突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JQQT9001H2GMGVLN3DT1",
+    "description": "54w 红点 满改",
+    "note": ""
+  },
+  {
+    "id": 18,
+    "gun": "KC17",
+    "fullName": "KC17突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IU4OKO081SNL6KO8PQSD",
+    "description": "25w  红点  半改",
+    "note": ""
+  },
+  {
+    "id": 19,
+    "gun": "KC17",
+    "fullName": "KC17突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IU4OLC081SNL6KO8PQSD",
+    "description": "19w  丐版",
+    "note": ""
+  },
+  {
+    "id": 20,
+    "gun": "KC17",
+    "fullName": "KC17突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IU4OM4081SNL6KO8PQSD",
+    "description": "34w 二倍 半改",
+    "note": ""
+  },
+  {
+    "id": 21,
+    "gun": "K437",
+    "fullName": "K437突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IURE5G04PV5FOG2VV967",
+    "description": "52w满改红点操速版",
+    "note": ""
+  },
+  {
+    "id": 22,
+    "gun": "K437",
+    "fullName": "K437突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JR4CL801H2GMGVLN3DT1",
+    "description": "31w半改",
+    "note": ""
+  },
+  {
+    "id": 23,
+    "gun": "K437",
+    "fullName": "K437突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IURHJ804PV5FOG2VV967",
+    "description": "20w丐版",
+    "note": ""
+  },
+  {
+    "id": 24,
+    "gun": "K437",
+    "fullName": "K437突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JR4CLS01H2GMGVLN3DT1",
+    "description": "49w 三倍满改 随意换镜子",
+    "note": ""
+  },
+  {
+    "id": 25,
+    "gun": "K437",
+    "fullName": "K437突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IURHM804PV5FOG2VV967",
+    "description": "33w半改和满改一个射程 绝航",
+    "note": ""
+  },
+  {
+    "id": 26,
+    "gun": "M7",
+    "fullName": "M7战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JR4COK01H2GMGVLN3DT1",
+    "description": "70w半改红点堤风长枪管",
+    "note": ""
+  },
+  {
+    "id": 27,
+    "gun": "M7",
+    "fullName": "M7战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JR4CP401H2GMGVLN3DT1",
+    "description": "43w半改红点",
+    "note": ""
+  },
+  {
+    "id": 28,
+    "gun": "M7",
+    "fullName": "M7战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JR4CPG01H2GMGVLN3DT1",
+    "description": "100w红点  高操速版本 可换倍镜但操速会降低",
+    "note": ""
+  },
+  {
+    "id": 29,
+    "gun": "M7",
+    "fullName": "M7战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JR4CPS01H2GMGVLN3DT1",
+    "description": "100w二倍",
+    "note": ""
+  },
+  {
+    "id": 30,
+    "gun": "M7",
+    "fullName": "M7战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JR4CQ801H2GMGVLN3DT1",
+    "description": "90w三倍  先进消音 三倍压不住换二倍",
+    "note": ""
+  },
+  {
+    "id": 31,
+    "gun": "G3",
+    "fullName": "G3战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J0P1RK081SNL6KO8PQSD",
+    "description": "44w超绝满改 1.5/5倍镜",
+    "note": ""
+  },
+  {
+    "id": 32,
+    "gun": "G3",
+    "fullName": "G3战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IV3O3004PV5FOG2VV967",
+    "description": "35w满改  3倍",
+    "note": ""
+  },
+  {
+    "id": 33,
+    "gun": "G3",
+    "fullName": "G3战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IV3O4804PV5FOG2VV967",
+    "description": "20w半改",
+    "note": ""
+  },
+  {
+    "id": 34,
+    "gun": "G3",
+    "fullName": "G3战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IV3O5804PV5FOG2VV967",
+    "description": "12w丐版",
+    "note": ""
+  },
+  {
+    "id": 35,
+    "gun": "SCAR-H",
+    "fullName": "SCAR-H战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUUG5C04PV5FOG2VV967",
+    "description": "50w满改  随意换镜子",
+    "note": ""
+  },
+  {
+    "id": 36,
+    "gun": "SCAR-H",
+    "fullName": "SCAR-H战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUUG6G04PV5FOG2VV967",
+    "description": "57w满改 高操速红点",
+    "note": ""
+  },
+  {
+    "id": 37,
+    "gun": "SCAR-H",
+    "fullName": "SCAR-H战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUUG7K04PV5FOG2VV967",
+    "description": "32w半改激光枪",
+    "note": ""
+  },
+  {
+    "id": 38,
+    "gun": "SCAR-H",
+    "fullName": "SCAR-H战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUUG9O04PV5FOG2VV967",
+    "description": "16w丐版",
+    "note": ""
+  },
+  {
+    "id": 39,
+    "gun": "SG552",
+    "fullName": "SG552突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J5NRR8081SNL6KO8PQSD",
+    "description": "43W满改 随意换镜子",
+    "note": ""
+  },
+  {
+    "id": 40,
+    "gun": "SG552",
+    "fullName": "SG552突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J5NS8C081SNL6KO8PQSD",
+    "description": "21w红点",
+    "note": ""
+  },
+  {
+    "id": 41,
+    "gun": "SG552",
+    "fullName": "SG552突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J5NS90081SNL6KO8PQSD",
+    "description": "10w丐版",
+    "note": ""
+  },
+  {
+    "id": 42,
+    "gun": "SG552",
+    "fullName": "SG552突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J5NS9K081SNL6KO8PQSD",
+    "description": "45w猎犬枪管满改",
+    "note": ""
+  },
+  {
+    "id": 43,
+    "gun": "SG552",
+    "fullName": "SG552突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JF9ULK01H2GMGVLN3DT1",
+    "description": "15w猎犬丐版",
+    "note": ""
+  },
+  {
+    "id": 44,
+    "gun": "PTR-32",
+    "fullName": "PTR-32突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J4O9S8081SNL6KO8PQSD",
+    "description": "43W满改",
+    "note": ""
+  },
+  {
+    "id": 45,
+    "gun": "PTR-32",
+    "fullName": "PTR-32突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J4O9SK081SNL6KO8PQSD",
+    "description": "22w半改",
+    "note": ""
+  },
+  {
+    "id": 46,
+    "gun": "PTR-32",
+    "fullName": "PTR-32突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J4O9T8081SNL6KO8PQSD",
+    "description": "14w丐版",
+    "note": ""
+  },
+  {
+    "id": 47,
+    "gun": "M16A4",
+    "fullName": "M16A4突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IURSQ004PV5FOG2VV967",
+    "description": "40w满改",
+    "note": ""
+  },
+  {
+    "id": 48,
+    "gun": "M16A4",
+    "fullName": "M16A4突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IURSS804PV5FOG2VV967",
+    "description": "28w半改",
+    "note": ""
+  },
+  {
+    "id": 49,
+    "gun": "M16A4",
+    "fullName": "M16A4突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IURT3O04PV5FOG2VV967",
+    "description": "12w丐版",
+    "note": ""
+  },
+  {
+    "id": 50,
+    "gun": "K416",
+    "fullName": "K416突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUQAQ0081SNL6KO8PQSD",
+    "description": "59w满改 随意换镜子 建议玩红点",
+    "note": ""
+  },
+  {
+    "id": 51,
+    "gun": "K416",
+    "fullName": "K416突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUQAR4081SNL6KO8PQSD",
+    "description": "32w半改 绝巴",
+    "note": ""
+  },
+  {
+    "id": 52,
+    "gun": "K416",
+    "fullName": "K416突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUQARS081SNL6KO8PQSD",
+    "description": "17w丐版",
+    "note": ""
+  },
+  {
+    "id": 53,
+    "gun": "K416",
+    "fullName": "K416突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JQR3CG01H2GMGVLN3DT1",
+    "description": "70w满改开镜腰射兼顾版",
+    "note": ""
+  },
+  {
+    "id": 54,
+    "gun": "K416",
+    "fullName": "K416突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUQAT4081SNL6KO8PQSD",
+    "description": "47w半改  绝航",
+    "note": ""
+  },
+  {
+    "id": 55,
+    "gun": "M4A1",
+    "fullName": "M4A1突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUQ00C081SNL6KO8PQSD",
+    "description": "44w满改 2/4倍镜",
+    "note": "适合新手，高稳定且秒伤不俗当前版本最适合新手的武器"
+  },
+  {
+    "id": 56,
+    "gun": "M4A1",
+    "fullName": "M4A1突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JQR28K01H2GMGVLN3DT1",
+    "description": "开镜腰射双修流",
+    "note": "适合新手，高稳定且秒伤不俗当前版本最适合新手的武器"
+  },
+  {
+    "id": 57,
+    "gun": "M4A1",
+    "fullName": "M4A1突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUQ01K081SNL6KO8PQSD",
+    "description": "32w半改3倍镜",
+    "note": "适合新手，高稳定且秒伤不俗当前版本最适合新手的武器"
+  },
+  {
+    "id": 58,
+    "gun": "M4A1",
+    "fullName": "M4A1突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUQ028081SNL6KO8PQSD",
+    "description": "19w丐版",
+    "note": "适合新手，高稳定且秒伤不俗当前版本最适合新手的武器"
+  },
+  {
+    "id": 59,
+    "gun": "M4A1",
+    "fullName": "M4A1突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUQ02S081SNL6KO8PQSD",
+    "description": "32w半改红点",
+    "note": "适合新手，高稳定且秒伤不俗当前版本最适合新手的武器"
+  },
+  {
+    "id": 60,
+    "gun": "QBZ95-1",
+    "fullName": "QBZ95-1突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IURUDO04PV5FOG2VV967",
+    "description": "32w满改",
+    "note": ""
+  },
+  {
+    "id": 61,
+    "gun": "QBZ95-1",
+    "fullName": "QBZ95-1突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IURUEO04PV5FOG2VV967",
+    "description": "12w丐版",
+    "note": ""
+  },
+  {
+    "id": 62,
+    "gun": "QBZ95-1",
+    "fullName": "QBZ95-1突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IURUFK04PV5FOG2VV967",
+    "description": "23w半改",
+    "note": ""
+  },
+  {
+    "id": 63,
+    "gun": "ASh-12",
+    "fullName": "ASh-12战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J899BG081SNL6KO8PQSD",
+    "description": "57w红点开镜版",
+    "note": ""
+  },
+  {
+    "id": 64,
+    "gun": "ASh-12",
+    "fullName": "ASh-12战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J899CO081SNL6KO8PQSD",
+    "description": "45w红点半改",
+    "note": ""
+  },
+  {
+    "id": 65,
+    "gun": "ASh-12",
+    "fullName": "ASh-12战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J899DC081SNL6KO8PQSD",
+    "description": "30w腰射“91”版",
+    "note": ""
+  },
+  {
+    "id": 66,
+    "gun": "ASh-12",
+    "fullName": "ASh-12战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J899E0081SNL6KO8PQSD",
+    "description": "战斧枪管满改，随意换镜子",
+    "note": ""
+  },
+  {
+    "id": 67,
+    "gun": "ASh-12",
+    "fullName": "ASh-12战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J899EO081SNL6KO8PQSD",
+    "description": "34w99腰射",
+    "note": ""
+  },
+  {
+    "id": 68,
+    "gun": "AK-12",
+    "fullName": "AK-12突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUSG9O04PV5FOG2VV967",
+    "description": "39w满改",
+    "note": ""
+  },
+  {
+    "id": 69,
+    "gun": "AK-12",
+    "fullName": "AK-12突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUSGAK04PV5FOG2VV967",
+    "description": "44w满改",
+    "note": ""
+  },
+  {
+    "id": 70,
+    "gun": "AK-12",
+    "fullName": "AK-12突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUSGC004PV5FOG2VV967",
+    "description": "32w半改",
+    "note": ""
+  },
+  {
+    "id": 71,
+    "gun": "AK-12",
+    "fullName": "AK-12突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUSGD004PV5FOG2VV967",
+    "description": "14w丐版",
+    "note": ""
+  },
+  {
+    "id": 72,
+    "gun": "AKM",
+    "fullName": "AKM突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JQ9T0O01H2GMGVLN3DT1",
+    "description": "46w超绝满改， 随意换倍镜",
+    "note": "建议配合屏息玩这把枪"
+  },
+  {
+    "id": 73,
+    "gun": "AKM",
+    "fullName": "AKM突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUS0SO04PV5FOG2VV967",
+    "description": "36w半改 3倍",
+    "note": "建议配合屏息玩这把枪"
+  },
+  {
+    "id": 74,
+    "gun": "AKM",
+    "fullName": "AKM突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUS0TO04PV5FOG2VV967",
+    "description": "14w丐版",
+    "note": "建议配合屏息玩这把枪"
+  },
+  {
+    "id": 75,
+    "gun": "AKM",
+    "fullName": "AKM突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JF16HK01H2GMGVLN3DT1",
+    "description": "28w腰射急停流玩法",
+    "note": "建议配合屏息玩这把枪"
+  },
+  {
+    "id": 76,
+    "gun": "AKM",
+    "fullName": "AKM突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUS29004PV5FOG2VV967",
+    "description": "25w红点",
+    "note": "建议配合屏息玩这把枪"
+  },
+  {
+    "id": 77,
+    "gun": "AUG",
+    "fullName": "AUG突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J0GHRS081SNL6KO8PQSD",
+    "description": "45w 60发弹鼓 炮台版",
+    "note": ""
+  },
+  {
+    "id": 78,
+    "gun": "AUG",
+    "fullName": "AUG突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J0GHT0081SNL6KO8PQSD",
+    "description": "39w 1.5/5 激光枪",
+    "note": ""
+  },
+  {
+    "id": 79,
+    "gun": "AUG",
+    "fullName": "AUG突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J0GHUG081SNL6KO8PQSD",
+    "description": "32w 激光枪",
+    "note": ""
+  },
+  {
+    "id": 80,
+    "gun": "AUG",
+    "fullName": "AUG突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J0GHV4081SNL6KO8PQSD",
+    "description": "23w丐版激光枪",
+    "note": ""
+  },
+  {
+    "id": 81,
+    "gun": "AUG",
+    "fullName": "AUG突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J0GHVO081SNL6KO8PQSD",
+    "description": "16w红点",
+    "note": ""
+  },
+  {
+    "id": 82,
+    "gun": "AS Val",
+    "fullName": "AS Val突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JR4CDO01H2GMGVLN3DT1",
+    "description": "80w满改2/4镜",
+    "note": ""
+  },
+  {
+    "id": 83,
+    "gun": "AS Val",
+    "fullName": "AS Val突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JR4C8K01H2GMGVLN3DT1",
+    "description": "47w半改",
+    "note": ""
+  },
+  {
+    "id": 84,
+    "gun": "AS Val",
+    "fullName": "AS Val突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JR4CI001H2GMGVLN3DT1",
+    "description": "70w满改激光枪",
+    "note": ""
+  },
+  {
+    "id": 85,
+    "gun": "AS Val",
+    "fullName": "AS Val突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6JQQTE801H2GMGVLN3DT1",
+    "description": "79w操速比上面更高，但是没上面好压",
+    "note": ""
+  },
+  {
+    "id": 86,
+    "gun": "AS Val",
+    "fullName": "AS Val突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IVDCDS081SNL6KO8PQSD",
+    "description": "46W半改刺客巨浪",
+    "note": ""
+  },
+  {
+    "id": 87,
+    "gun": "腾龙",
+    "fullName": "腾龙突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IQRQNC081SNL6KO8PQSD",
+    "description": "54w高操速高导",
+    "note": "当前版本只推荐玩高速导气版本"
+  },
+  {
+    "id": 88,
+    "gun": "腾龙",
+    "fullName": "腾龙突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IQRQO4081SNL6KO8PQSD",
+    "description": "36w半改 绝巴高导",
+    "note": "当前版本只推荐玩高速导气版本"
+  },
+  {
+    "id": 89,
+    "gun": "腾龙",
+    "fullName": "腾龙突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IQRQOO081SNL6KO8PQSD",
+    "description": "45w半改 绝航高导",
+    "note": "当前版本只推荐玩高速导气版本"
+  },
+  {
+    "id": 90,
+    "gun": "腾龙",
+    "fullName": "腾龙突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IQRQPC081SNL6KO8PQSD",
+    "description": "54w二倍镜 高导",
+    "note": "当前版本只推荐玩高速导气版本"
+  },
+  {
+    "id": 91,
+    "gun": "腾龙",
+    "fullName": "腾龙突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IQRQQ0081SNL6KO8PQSD",
+    "description": "27w丐版高速导气",
+    "note": "当前版本只推荐玩高速导气版本"
+  },
+  {
+    "id": 92,
+    "gun": "CAR-15",
+    "fullName": "CAR-15突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J22MHS04PV5FOG2VV967",
+    "description": "41w满改",
+    "note": ""
+  },
+  {
+    "id": 93,
+    "gun": "CAR-15",
+    "fullName": "CAR-15突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J22MJ404PV5FOG2VV967",
+    "description": "14w丐版",
+    "note": ""
+  },
+  {
+    "id": 94,
+    "gun": "CAR-15",
+    "fullName": "CAR-15突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6J22ML404PV5FOG2VV967",
+    "description": "23w半改",
+    "note": ""
+  },
+  {
+    "id": 95,
+    "gun": "AKS-74U",
+    "fullName": "AKS-74U突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUS2B404PV5FOG2VV967",
+    "description": "9w2开镜",
+    "note": ""
+  },
+  {
+    "id": 96,
+    "gun": "AKS-74U",
+    "fullName": "AKS-74U突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带",
+    "code": "6IUS2CK04PV5FOG2VV967",
+    "description": "37w满改",
+    "note": ""
+  },
+  {
+    "id": 97,
+    "gun": "MK4",
+    "fullName": "MK4冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6J1MS6O04PV5FOG2VV967",
+    "description": "49w满改三连发红点",
+    "note": ""
+  },
+  {
+    "id": 98,
+    "gun": "MK4",
+    "fullName": "MK4冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JBBR8K01H2GMGVLN3DT1",
+    "description": "47w满改三倍开镜腰射双修",
+    "note": ""
+  },
+  {
+    "id": 99,
+    "gun": "MK4",
+    "fullName": "MK4冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6J1MS8804PV5FOG2VV967",
+    "description": "55w满改红点全自动",
+    "note": ""
+  },
+  {
+    "id": 100,
+    "gun": "MK4",
+    "fullName": "MK4冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6J1MS9C04PV5FOG2VV967",
+    "description": "20w丐版三连发",
+    "note": ""
+  },
+  {
+    "id": 101,
+    "gun": "MK4",
+    "fullName": "MK4冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6J1MSAC04PV5FOG2VV967",
+    "description": "30w半改三连发",
+    "note": ""
+  },
+  {
+    "id": 102,
+    "gun": "勇士",
+    "fullName": "勇士冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6IURMO804PV5FOG2VV967",
+    "description": "45w红点版",
+    "note": ""
+  },
+  {
+    "id": 103,
+    "gun": "勇士",
+    "fullName": "勇士冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6IURMP804PV5FOG2VV967",
+    "description": "18w 100腰射",
+    "note": ""
+  },
+  {
+    "id": 104,
+    "gun": "勇士",
+    "fullName": "勇士冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6IURMQ404PV5FOG2VV967",
+    "description": "12w开镜版",
+    "note": ""
+  },
+  {
+    "id": 105,
+    "gun": "勇士",
+    "fullName": "勇士冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6IURMRC04PV5FOG2VV967",
+    "description": "19w 开镜穿甲流",
+    "note": ""
+  },
+  {
+    "id": 106,
+    "gun": "勇士",
+    "fullName": "勇士冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6IURMS804PV5FOG2VV967",
+    "description": "9w 88腰射",
+    "note": ""
+  },
+  {
+    "id": 107,
+    "gun": "SR-3M",
+    "fullName": "SR-3M紧凑突击步枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JRFFN401H2GMGVLN3DT1",
+    "description": "69w满改极致射程",
+    "note": ""
+  },
+  {
+    "id": 108,
+    "gun": "SR-3M",
+    "fullName": "SR-3M紧凑突击步枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JRFFQO01H2GMGVLN3DT1",
+    "description": "20w丐版可开镜可腰射",
+    "note": ""
+  },
+  {
+    "id": 109,
+    "gun": "SR-3M",
+    "fullName": "SR-3M紧凑突击步枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JRFFR401H2GMGVLN3DT1",
+    "description": "26W 满腰版",
+    "note": ""
+  },
+  {
+    "id": 110,
+    "gun": "SR-3M",
+    "fullName": "SR-3M紧凑突击步枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JRFFRG01H2GMGVLN3DT1",
+    "description": "77w满改开镜腰射双修流，但是射程低",
+    "note": ""
+  },
+  {
+    "id": 111,
+    "gun": "SR-3M",
+    "fullName": "SR-3M紧凑突击步枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JRFFS401H2GMGVLN3DT1",
+    "description": "53w半改可开镜可腰射得意之作",
+    "note": ""
+  },
+  {
+    "id": 112,
+    "gun": "SMG-45",
+    "fullName": "SMG-45冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6IV30SC04PV5FOG2VV967",
+    "description": "50W满改",
+    "note": ""
+  },
+  {
+    "id": 113,
+    "gun": "SMG-45",
+    "fullName": "SMG-45冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6IV30TC04PV5FOG2VV967",
+    "description": "17W满腰射",
+    "note": ""
+  },
+  {
+    "id": 114,
+    "gun": "SMG-45",
+    "fullName": "SMG-45冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6IV30UK04PV5FOG2VV967",
+    "description": "8w丐中丐",
+    "note": ""
+  },
+  {
+    "id": 115,
+    "gun": "SMG-45",
+    "fullName": "SMG-45冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6IV30VK04PV5FOG2VV967",
+    "description": "27W双爆闪满腰射",
+    "note": ""
+  },
+  {
+    "id": 116,
+    "gun": "P90",
+    "fullName": "P90冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JAO5GO01H2GMGVLN3DT1",
+    "description": "46w回声满改",
+    "note": ""
+  },
+  {
+    "id": 117,
+    "gun": "P90",
+    "fullName": "P90冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JAO5IO01H2GMGVLN3DT1",
+    "description": "14W丐版",
+    "note": ""
+  },
+  {
+    "id": 118,
+    "gun": "P90",
+    "fullName": "P90冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6IUPG44081SNL6KO8PQSD",
+    "description": "31w半改",
+    "note": ""
+  },
+  {
+    "id": 119,
+    "gun": "P90",
+    "fullName": "P90冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6IUPG4O081SNL6KO8PQSD",
+    "description": "44w多口径满改",
+    "note": ""
+  },
+  {
+    "id": 120,
+    "gun": "P90",
+    "fullName": "P90冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JAO5HG01H2GMGVLN3DT1",
+    "description": "38w满改长弓精钢枪管",
+    "note": ""
+  },
+  {
+    "id": 121,
+    "gun": "MP7",
+    "fullName": "MP7冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JRFGIG01H2GMGVLN3DT1",
+    "description": "40w开镜腰射双修流",
+    "note": ""
+  },
+  {
+    "id": 122,
+    "gun": "MP7",
+    "fullName": "MP7冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JRFGJ401H2GMGVLN3DT1",
+    "description": "18w丐版腰射流",
+    "note": ""
+  },
+  {
+    "id": 123,
+    "gun": "MP7",
+    "fullName": "MP7冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JRFGJG01H2GMGVLN3DT1",
+    "description": "65w60发大弹鼓开镜腰射双修版本",
+    "note": ""
+  },
+  {
+    "id": 124,
+    "gun": "MP7",
+    "fullName": "MP7冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JRFGJS01H2GMGVLN3DT1",
+    "description": "35w满腰射",
+    "note": ""
+  },
+  {
+    "id": 125,
+    "gun": "MP7",
+    "fullName": "MP7冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JRFGK801H2GMGVLN3DT1",
+    "description": "30w开镜腰射皆可",
+    "note": ""
+  },
+  {
+    "id": 126,
+    "gun": "MP5",
+    "fullName": "MP5冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6J12TBC04PV5FOG2VV967",
+    "description": "45w三爆闪 黄金大便",
+    "note": ""
+  },
+  {
+    "id": 127,
+    "gun": "MP5",
+    "fullName": "MP5冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6J12TDC04PV5FOG2VV967",
+    "description": "10w可开镜可修脚",
+    "note": ""
+  },
+  {
+    "id": 128,
+    "gun": "MP5",
+    "fullName": "MP5冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6J12TEG04PV5FOG2VV967",
+    "description": "11w修脚",
+    "note": ""
+  },
+  {
+    "id": 129,
+    "gun": "QCQ171",
+    "fullName": "QCQ171冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JQR3T001H2GMGVLN3DT1",
+    "description": "46w满改 稳固",
+    "note": ""
+  },
+  {
+    "id": 130,
+    "gun": "QCQ171",
+    "fullName": "QCQ171冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6IUQAVO081SNL6KO8PQSD",
+    "description": "47w满改 高速",
+    "note": ""
+  },
+  {
+    "id": 131,
+    "gun": "QCQ171",
+    "fullName": "QCQ171冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6IUQB0S081SNL6KO8PQSD",
+    "description": "10w丐版修脚",
+    "note": ""
+  },
+  {
+    "id": 132,
+    "gun": "QCQ171",
+    "fullName": "QCQ171冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6IUQB1G081SNL6KO8PQSD",
+    "description": "32w半改 稳固",
+    "note": ""
+  },
+  {
+    "id": 133,
+    "gun": "QCQ171",
+    "fullName": "QCQ171冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6IUQB28081SNL6KO8PQSD",
+    "description": "40w魔丸改法",
+    "note": ""
+  },
+  {
+    "id": 134,
+    "gun": "Vector",
+    "fullName": "Vector冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6J5VEJS04PV5FOG2VV967",
+    "description": "58w开镜流",
+    "note": ""
+  },
+  {
+    "id": 135,
+    "gun": "Vector",
+    "fullName": "Vector冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JKT6SC01H2GMGVLN3DT1",
+    "description": "51w100腰射",
+    "note": ""
+  },
+  {
+    "id": 136,
+    "gun": "Vector",
+    "fullName": "Vector冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6J5VEKS04PV5FOG2VV967",
+    "description": "26W84腰射",
+    "note": ""
+  },
+  {
+    "id": 137,
+    "gun": "Vector",
+    "fullName": "Vector冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6J5VELO04PV5FOG2VV967",
+    "description": "31w84腰射带激光",
+    "note": ""
+  },
+  {
+    "id": 138,
+    "gun": "Vector",
+    "fullName": "Vector冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JKT6TK01H2GMGVLN3DT1",
+    "description": "59w开镜腰射双修流",
+    "note": ""
+  },
+  {
+    "id": 139,
+    "gun": "UZI",
+    "fullName": "UZI冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6J15QTK04PV5FOG2VV967",
+    "description": "9w开镜",
+    "note": ""
+  },
+  {
+    "id": 140,
+    "gun": "UZI",
+    "fullName": "UZI冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6J15QUG04PV5FOG2VV967",
+    "description": "9w腰射",
+    "note": ""
+  },
+  {
+    "id": 141,
+    "gun": "UZI",
+    "fullName": "UZI冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6J15QVS04PV5FOG2VV967",
+    "description": "30w满改",
+    "note": ""
+  },
+  {
+    "id": 142,
+    "gun": "野牛",
+    "fullName": "野牛冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JAO5QO01H2GMGVLN3DT1",
+    "description": "10w开镜",
+    "note": ""
+  },
+  {
+    "id": 143,
+    "gun": "野牛",
+    "fullName": "野牛冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JAO5RO01H2GMGVLN3DT1",
+    "description": "16w腰射",
+    "note": ""
+  },
+  {
+    "id": 144,
+    "gun": "野牛",
+    "fullName": "野牛冲锋枪",
+    "category": "冲锋枪",
+    "mode": "烽火地带",
+    "code": "6JAO5SC01H2GMGVLN3DT1",
+    "description": "33w满改",
+    "note": ""
+  },
+  {
+    "id": 145,
+    "gun": "M82",
+    "fullName": "M82狙击步枪",
+    "category": "狙击枪",
+    "mode": "烽火地带",
+    "code": "6JNVCVC01H2GMGVLN3DT1",
+    "description": "这版初速高",
+    "note": ""
+  },
+  {
+    "id": 146,
+    "gun": "M82",
+    "fullName": "M82狙击步枪",
+    "category": "狙击枪",
+    "mode": "烽火地带",
+    "code": "6JO6LGS01H2GMGVLN3DT1",
+    "description": "这版更稳定",
+    "note": ""
+  },
+  {
+    "id": 147,
+    "gun": "M82",
+    "fullName": "M82狙击步枪",
+    "category": "狙击枪",
+    "mode": "烽火地带",
+    "code": "6JQQS4O01H2GMGVLN3DT1",
+    "description": "这版是红点版",
+    "note": ""
+  },
+  {
+    "id": 148,
+    "gun": "AWM",
+    "fullName": "AWM狙击步枪",
+    "category": "狙击枪",
+    "mode": "烽火地带",
+    "code": "6IVH1OO04PV5FOG2VV967",
+    "description": "极致枪口初速，但是操速会慢点",
+    "note": ""
+  },
+  {
+    "id": 149,
+    "gun": "AWM",
+    "fullName": "AWM狙击步枪",
+    "category": "狙击枪",
+    "mode": "烽火地带",
+    "code": "6IVH1PS04PV5FOG2VV967",
+    "description": "枪口初速够用，操速比上面高",
+    "note": ""
+  },
+  {
+    "id": 150,
+    "gun": "M700",
+    "fullName": "M700狙击步枪",
+    "category": "狙击枪",
+    "mode": "烽火地带",
+    "code": "6HRSM8K0CIC66KM01JOGI",
+    "description": "48w满改",
+    "note": ""
+  },
+  {
+    "id": 151,
+    "gun": "M700",
+    "fullName": "M700狙击步枪",
+    "category": "狙击枪",
+    "mode": "烽火地带",
+    "code": "6HRSM9S0CIC66KM01JOGI",
+    "description": "23w半改",
+    "note": ""
+  },
+  {
+    "id": 152,
+    "gun": "M700",
+    "fullName": "M700狙击步枪",
+    "category": "狙击枪",
+    "mode": "烽火地带",
+    "code": "6HRSMAG0CIC66KM01JOGI",
+    "description": "36w CF幻神版改枪",
+    "note": ""
+  },
+  {
+    "id": 153,
+    "gun": "R93",
+    "fullName": "R93狙击步枪",
+    "category": "狙击枪",
+    "mode": "烽火地带",
+    "code": "6IUPFD8081SNL6KO8PQSD",
+    "description": "28W满改",
+    "note": ""
+  },
+  {
+    "id": 154,
+    "gun": "R93",
+    "fullName": "R93狙击步枪",
+    "category": "狙击枪",
+    "mode": "烽火地带",
+    "code": "6IUPFHK081SNL6KO8PQSD",
+    "description": "15w丐版",
+    "note": ""
+  },
+  {
+    "id": 155,
+    "gun": "SV-98",
+    "fullName": "SV-98狙击步枪",
+    "category": "狙击枪",
+    "mode": "烽火地带",
+    "code": "6IURIJK04PV5FOG2VV967",
+    "description": "29w满改",
+    "note": ""
+  },
+  {
+    "id": 156,
+    "gun": "SV-98",
+    "fullName": "SV-98狙击步枪",
+    "category": "狙击枪",
+    "mode": "烽火地带",
+    "code": "6IURK6O04PV5FOG2VV967",
+    "description": "14w丐版",
+    "note": ""
+  },
+  {
+    "id": 157,
+    "gun": "FS-12",
+    "fullName": "FS-12霰弹枪",
+    "category": "霰弹枪",
+    "mode": "烽火地带",
+    "code": "6JO6LQ801H2GMGVLN3DT1",
+    "description": "满改腰射",
+    "note": ""
+  },
+  {
+    "id": 158,
+    "gun": "FS-12",
+    "fullName": "FS-12霰弹枪",
+    "category": "霰弹枪",
+    "mode": "烽火地带",
+    "code": "6JB7PTK01H2GMGVLN3DT1",
+    "description": "丐版开镜",
+    "note": ""
+  },
+  {
+    "id": 159,
+    "gun": "FS-12",
+    "fullName": "FS-12霰弹枪",
+    "category": "霰弹枪",
+    "mode": "烽火地带",
+    "code": "6JB7PU401H2GMGVLN3DT1",
+    "description": "满改开镜当连狙打",
+    "note": ""
+  },
+  {
+    "id": 160,
+    "gun": "FS-12",
+    "fullName": "FS-12霰弹枪",
+    "category": "霰弹枪",
+    "mode": "烽火地带",
+    "code": "6JO6LTG01H2GMGVLN3DT1",
+    "description": "丐版腰射",
+    "note": ""
+  },
+  {
+    "id": 161,
+    "gun": "725",
+    "fullName": "725双管霰弹枪",
+    "category": "霰弹枪",
+    "mode": "烽火地带",
+    "code": "6J1GOVK081SNL6KO8PQSD",
+    "description": "腰射龙息弹/鹿弹",
+    "note": ""
+  },
+  {
+    "id": 162,
+    "gun": "725",
+    "fullName": "725双管霰弹枪",
+    "category": "霰弹枪",
+    "mode": "烽火地带",
+    "code": "6J1GP0C081SNL6KO8PQSD",
+    "description": "莽侠改法",
+    "note": ""
+  },
+  {
+    "id": 163,
+    "gun": "S12K",
+    "fullName": "S12K霰弹枪",
+    "category": "霰弹枪",
+    "mode": "烽火地带",
+    "code": "6J15M0004PV5FOG2VV967",
+    "description": "腰射版",
+    "note": ""
+  },
+  {
+    "id": 164,
+    "gun": "S12K",
+    "fullName": "S12K霰弹枪",
+    "category": "霰弹枪",
+    "mode": "烽火地带",
+    "code": "6J15MOC04PV5FOG2VV967",
+    "description": "腰射爆闪版",
+    "note": ""
+  },
+  {
+    "id": 165,
+    "gun": "S12K",
+    "fullName": "S12K霰弹枪",
+    "category": "霰弹枪",
+    "mode": "烽火地带",
+    "code": "6J15MQ004PV5FOG2VV967",
+    "description": "撞火枪托版",
+    "note": ""
+  },
+  {
+    "id": 166,
+    "gun": "M1014",
+    "fullName": "M1014霰弹枪",
+    "category": "霰弹枪",
+    "mode": "烽火地带",
+    "code": "6J22MMO04PV5FOG2VV967",
+    "description": "开镜腰射兼顾",
+    "note": ""
+  },
+  {
+    "id": 167,
+    "gun": "M1014",
+    "fullName": "M1014霰弹枪",
+    "category": "霰弹枪",
+    "mode": "烽火地带",
+    "code": "6J22MNK04PV5FOG2VV967",
+    "description": "腰射版",
+    "note": ""
+  },
+  {
+    "id": 168,
+    "gun": "M870",
+    "fullName": "M870霰弹枪",
+    "category": "霰弹枪",
+    "mode": "烽火地带",
+    "code": "6J4OA0C081SNL6KO8PQSD",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 169,
+    "gun": "PKM",
+    "fullName": "PKM通用机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6IUPGJK081SNL6KO8PQSD",
+    "description": "46w三倍",
+    "note": ""
+  },
+  {
+    "id": 170,
+    "gun": "PKM",
+    "fullName": "PKM通用机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6IUPGKO081SNL6KO8PQSD",
+    "description": "19w丐版",
+    "note": ""
+  },
+  {
+    "id": 171,
+    "gun": "PKM",
+    "fullName": "PKM通用机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6IUPGLC081SNL6KO8PQSD",
+    "description": "48w红点  高操速版本",
+    "note": ""
+  },
+  {
+    "id": 172,
+    "gun": "PKM",
+    "fullName": "PKM通用机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6IUPGM0081SNL6KO8PQSD",
+    "description": "38w半改红点",
+    "note": ""
+  },
+  {
+    "id": 173,
+    "gun": "PKM",
+    "fullName": "PKM通用机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6IUPGMO081SNL6KO8PQSD",
+    "description": "44w满改消音红点",
+    "note": ""
+  },
+  {
+    "id": 174,
+    "gun": "M250",
+    "fullName": "M250通用机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6J0O8AK04PV5FOG2VV967",
+    "description": "31w半改",
+    "note": ""
+  },
+  {
+    "id": 175,
+    "gun": "M250",
+    "fullName": "M250通用机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6JQR34G01H2GMGVLN3DT1",
+    "description": "56w满改 红点 高操速",
+    "note": ""
+  },
+  {
+    "id": 176,
+    "gun": "M250",
+    "fullName": "M250通用机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6J0O8DC04PV5FOG2VV967",
+    "description": "61W轻语",
+    "note": ""
+  },
+  {
+    "id": 177,
+    "gun": "M250",
+    "fullName": "M250通用机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6J0O8EC04PV5FOG2VV967",
+    "description": "22w丐版",
+    "note": ""
+  },
+  {
+    "id": 178,
+    "gun": "M250",
+    "fullName": "M250通用机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6J0O8F804PV5FOG2VV967",
+    "description": "63w满改，3倍镜",
+    "note": ""
+  },
+  {
+    "id": 179,
+    "gun": "M249",
+    "fullName": "M249轻机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6JS4S0801H2GMGVLN3DT1",
+    "description": "44W满改，随意换倍镜",
+    "note": ""
+  },
+  {
+    "id": 180,
+    "gun": "M249",
+    "fullName": "M249轻机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6JS4S1001H2GMGVLN3DT1",
+    "description": "16w丐版",
+    "note": ""
+  },
+  {
+    "id": 181,
+    "gun": "M249",
+    "fullName": "M249轻机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6JS4S1C01H2GMGVLN3DT1",
+    "description": "28w半改",
+    "note": ""
+  },
+  {
+    "id": 182,
+    "gun": "M249",
+    "fullName": "M249轻机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6JS4S4401H2GMGVLN3DT1",
+    "description": "链锯枪管",
+    "note": ""
+  },
+  {
+    "id": 183,
+    "gun": "QJB201",
+    "fullName": "QJB201轻机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6IUS80K04PV5FOG2VV967",
+    "description": "43w满改红点稳固导气",
+    "note": "短管没有扳机延迟，只建议玩短枪管，稳固导气纯轮椅，高速导气射速快但散射严重"
+  },
+  {
+    "id": 184,
+    "gun": "QJB201",
+    "fullName": "QJB201轻机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6IUS81S04PV5FOG2VV967",
+    "description": "40w满改红点高速导气开镜腰射兼顾疯狗版",
+    "note": "短管没有扳机延迟，只建议玩短枪管，稳固导气纯轮椅，高速导气射速快但散射严重"
+  },
+  {
+    "id": 185,
+    "gun": "QJB201",
+    "fullName": "QJB201轻机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6IUS83804PV5FOG2VV967",
+    "description": "40w满改2/4倍镜稳固导气架点",
+    "note": "短管没有扳机延迟，只建议玩短枪管，稳固导气纯轮椅，高速导气射速快但散射严重"
+  },
+  {
+    "id": 186,
+    "gun": "QJB201",
+    "fullName": "QJB201轻机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6IUS84C04PV5FOG2VV967",
+    "description": "27w半改红点稳固导气",
+    "note": "短管没有扳机延迟，只建议玩短枪管，稳固导气纯轮椅，高速导气射速快但散射严重"
+  },
+  {
+    "id": 187,
+    "gun": "QJB201",
+    "fullName": "QJB201轻机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带",
+    "code": "6IUS85O04PV5FOG2VV967",
+    "description": "20w丐版稳固导气",
+    "note": "短管没有扳机延迟，只建议玩短枪管，稳固导气纯轮椅，高速导气射速快但散射严重"
+  },
+  {
+    "id": 188,
+    "gun": "M14",
+    "fullName": "M14射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6J8L1RS081SNL6KO8PQSD",
+    "description": "72W满改 轻语消音",
+    "note": "更推荐满改，半改需要一定压枪功底"
+  },
+  {
+    "id": 189,
+    "gun": "M14",
+    "fullName": "M14射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6J8L1SG081SNL6KO8PQSD",
+    "description": "74w红点满改，双垂直适合压枪水平不高的人",
+    "note": "更推荐满改，半改需要一定压枪功底"
+  },
+  {
+    "id": 190,
+    "gun": "M14",
+    "fullName": "M14射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6J8L1TC081SNL6KO8PQSD",
+    "description": "50w半改，射程会低",
+    "note": "更推荐满改，半改需要一定压枪功底"
+  },
+  {
+    "id": 191,
+    "gun": "M14",
+    "fullName": "M14射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6JP42LO01H2GMGVLN3DT1",
+    "description": "72w满改  3倍镜",
+    "note": "更推荐满改，半改需要一定压枪功底"
+  },
+  {
+    "id": 192,
+    "gun": "M14",
+    "fullName": "M14射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6J8L1UO081SNL6KO8PQSD",
+    "description": "82w高操速50发大弹鼓版 高手专武较难压",
+    "note": "更推荐满改，半改需要一定压枪功底"
+  },
+  {
+    "id": 193,
+    "gun": "杠杆式步枪",
+    "fullName": "杠杆式步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6IV1TNO04PV5FOG2VV967",
+    "description": "21w 开镜射程之内单发打头颗秒版",
+    "note": ""
+  },
+  {
+    "id": 194,
+    "gun": "杠杆式步枪",
+    "fullName": "杠杆式步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6IV1TPS04PV5FOG2VV967",
+    "description": "21w 开镜连射版本",
+    "note": ""
+  },
+  {
+    "id": 195,
+    "gun": "杠杆式步枪",
+    "fullName": "杠杆式步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6IV1TR004PV5FOG2VV967",
+    "description": "11w 腰射修脚版",
+    "note": ""
+  },
+  {
+    "id": 196,
+    "gun": "杠杆式步枪",
+    "fullName": "杠杆式步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6IV1TS004PV5FOG2VV967",
+    "description": "15开镜腰射双修",
+    "note": ""
+  },
+  {
+    "id": 197,
+    "gun": "SVD",
+    "fullName": "SVD狙击步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6IVD0V804PV5FOG2VV967",
+    "description": "51W满改，1.5/5倍镜",
+    "note": ""
+  },
+  {
+    "id": 198,
+    "gun": "SVD",
+    "fullName": "SVD狙击步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6IVD12O04PV5FOG2VV967",
+    "description": "34w半改，三倍镜",
+    "note": ""
+  },
+  {
+    "id": 199,
+    "gun": "SVD",
+    "fullName": "SVD狙击步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6IVD14G04PV5FOG2VV967",
+    "description": "16w丐版",
+    "note": ""
+  },
+  {
+    "id": 200,
+    "gun": "SR-25",
+    "fullName": "SR-25射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6J0QDA404PV5FOG2VV967",
+    "description": "63W满改长枪管3/7倍镜",
+    "note": ""
+  },
+  {
+    "id": 201,
+    "gun": "SR-25",
+    "fullName": "SR-25射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6J0QDC804PV5FOG2VV967",
+    "description": "44w半改   3.5倍镜",
+    "note": ""
+  },
+  {
+    "id": 202,
+    "gun": "SR-25",
+    "fullName": "SR-25射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6J0QDDK04PV5FOG2VV967",
+    "description": "25w丐版 2倍镜",
+    "note": ""
+  },
+  {
+    "id": 203,
+    "gun": "SR-25",
+    "fullName": "SR-25射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6JQQUQ001H2GMGVLN3DT1",
+    "description": "61w短管高射速高伤版",
+    "note": ""
+  },
+  {
+    "id": 204,
+    "gun": "PSG-1",
+    "fullName": "PSG-1射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6JQQUAG01H2GMGVLN3DT1",
+    "description": "73w满改，3/7倍镜",
+    "note": ""
+  },
+  {
+    "id": 205,
+    "gun": "PSG-1",
+    "fullName": "PSG-1射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6JQQUE001H2GMGVLN3DT1",
+    "description": "46w半改，3倍镜",
+    "note": ""
+  },
+  {
+    "id": 206,
+    "gun": "PSG-1",
+    "fullName": "PSG-1射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6J1595C04PV5FOG2VV967",
+    "description": "21w丐版，二倍镜",
+    "note": ""
+  },
+  {
+    "id": 207,
+    "gun": "PSG-1",
+    "fullName": "PSG-1射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6J1596S04PV5FOG2VV967",
+    "description": "56w3/7镜 无托版",
+    "note": ""
+  },
+  {
+    "id": 208,
+    "gun": "Mini-14",
+    "fullName": "Mini-14射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6JQQUIS01H2GMGVLN3DT1",
+    "description": "这把是垃圾枪  做任务用 实战别用",
+    "note": ""
+  },
+  {
+    "id": 209,
+    "gun": "VSS",
+    "fullName": "VSS射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6JA9NRK01H2GMGVLN3DT1",
+    "description": "50w满改",
+    "note": ""
+  },
+  {
+    "id": 210,
+    "gun": "VSS",
+    "fullName": "VSS射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6JA9NVG01H2GMGVLN3DT1",
+    "description": "12w丐版",
+    "note": ""
+  },
+  {
+    "id": 211,
+    "gun": "VSS",
+    "fullName": "VSS射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6JA9O0K01H2GMGVLN3DT1",
+    "description": "47w满改",
+    "note": ""
+  },
+  {
+    "id": 212,
+    "gun": "VSS",
+    "fullName": "VSS射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6JA9O1S01H2GMGVLN3DT1",
+    "description": "35w半改",
+    "note": ""
+  },
+  {
+    "id": 213,
+    "gun": "SKS",
+    "fullName": "SKS射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6IUPFKK081SNL6KO8PQSD",
+    "description": "40W满改",
+    "note": ""
+  },
+  {
+    "id": 214,
+    "gun": "SKS",
+    "fullName": "SKS射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6IUPFM4081SNL6KO8PQSD",
+    "description": "23W丐版",
+    "note": ""
+  },
+  {
+    "id": 215,
+    "gun": "SKS",
+    "fullName": "SKS射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6JQR63K01H2GMGVLN3DT1",
+    "description": "54W满改 3.5倍镜",
+    "note": ""
+  },
+  {
+    "id": 216,
+    "gun": "SKS",
+    "fullName": "SKS射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6JQR65801H2GMGVLN3DT1",
+    "description": "59w满改 3/7倍镜",
+    "note": ""
+  },
+  {
+    "id": 217,
+    "gun": "SKS",
+    "fullName": "SKS射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带",
+    "code": "6JQR67G01H2GMGVLN3DT1",
+    "description": "52w满改 3/7倍镜",
+    "note": ""
+  },
+  {
+    "id": 218,
+    "gun": "M1911",
+    "fullName": "M1911",
+    "category": "手枪",
+    "mode": "烽火地带",
+    "code": "6J0ND7K04PV5FOG2VV967",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 219,
+    "gun": "G17",
+    "fullName": "G17",
+    "category": "手枪",
+    "mode": "烽火地带",
+    "code": "6J0NDLK04PV5FOG2VV967",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 220,
+    "gun": "93R",
+    "fullName": "93R",
+    "category": "手枪",
+    "mode": "烽火地带",
+    "code": "6J0NDP004PV5FOG2VV967",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 221,
+    "gun": "G18",
+    "fullName": "G18",
+    "category": "手枪",
+    "mode": "烽火地带",
+    "code": "6J0NDSG04PV5FOG2VV967",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 222,
+    "gun": "沙漠之鹰",
+    "fullName": "沙漠之鹰",
+    "category": "手枪",
+    "mode": "烽火地带",
+    "code": "6J0NE1404PV5FOG2VV967",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 223,
+    "gun": "沙漠之鹰",
+    "fullName": "沙漠之鹰",
+    "category": "手枪",
+    "mode": "烽火地带",
+    "code": "6JNVGJK01H2GMGVLN3DT1",
+    "description": "急停沙鹰",
+    "note": ""
+  },
+  {
+    "id": 224,
+    "gun": ".357左轮",
+    "fullName": ".357左轮",
+    "category": "手枪",
+    "mode": "烽火地带",
+    "code": "6J0NDUS04PV5FOG2VV967",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 225,
+    "gun": "QSZ92G",
+    "fullName": "QSZ92G",
+    "category": "手枪",
+    "mode": "烽火地带",
+    "code": "6J0NE3804PV5FOG2VV967",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 226,
+    "gun": "复合弓",
+    "fullName": "复合弓",
+    "category": "复合弓",
+    "mode": "烽火地带",
+    "code": "6J0EH98081SNL6KO8PQSD",
+    "description": "开镜流",
+    "note": ""
+  },
+  {
+    "id": 227,
+    "gun": "复合弓",
+    "fullName": "复合弓",
+    "category": "复合弓",
+    "mode": "烽火地带",
+    "code": "6J0EHA8081SNL6KO8PQSD",
+    "description": "腰射流",
+    "note": ""
+  },
+  {
+    "id": 228,
+    "gun": "M7",
+    "fullName": "M7战斗步枪",
+    "category": "步枪",
+    "mode": "烽火地带-高手版",
+    "code": "6JQQQNO01H2GMGVLN3DT1",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 229,
+    "gun": "KC17",
+    "fullName": "KC17突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带-高手版",
+    "code": "6JQQT9001H2GMGVLN3DT1",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 230,
+    "gun": "M14",
+    "fullName": "M14射手步枪",
+    "category": "射手步枪",
+    "mode": "烽火地带-高手版",
+    "code": "6HGM08S0CP06INJFV4JDR",
+    "description": "换轻语需要量力而行，更推荐用沙暴",
+    "note": ""
+  },
+  {
+    "id": 231,
+    "gun": "AS Val",
+    "fullName": "AS Val突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带-高手版",
+    "code": "6JQQTE801H2GMGVLN3DT1",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 232,
+    "gun": "M250",
+    "fullName": "M250通用机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带-高手版",
+    "code": "6JQR34G01H2GMGVLN3DT1",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 233,
+    "gun": "PKM",
+    "fullName": "PKM通用机枪",
+    "category": "轻机枪",
+    "mode": "烽火地带-高手版",
+    "code": "6IJFH0G081SNL6KO8PQSD",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 234,
+    "gun": "腾龙",
+    "fullName": "腾龙突击步枪",
+    "category": "步枪",
+    "mode": "烽火地带-高手版",
+    "code": "6IQRQNC081SNL6KO8PQSD",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 235,
+    "gun": "AR57",
+    "fullName": "AR57突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6JO6MIG01H2GMGVLN3DT1",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 236,
+    "gun": "MCX LT",
+    "fullName": "MCX LT突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6JB7QLC01H2GMGVLN3DT1",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 237,
+    "gun": "MK47",
+    "fullName": "MK47突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EDJ8089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 238,
+    "gun": "KC17",
+    "fullName": "KC17突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EDO4089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 239,
+    "gun": "K437",
+    "fullName": "K437突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EDL0089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 240,
+    "gun": "腾龙",
+    "fullName": "腾龙突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EDM4089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 241,
+    "gun": "腾龙",
+    "fullName": "腾龙突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EDMS089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 242,
+    "gun": "AS Val",
+    "fullName": "AS Val突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EDPG089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 243,
+    "gun": "CAR-15",
+    "fullName": "CAR-15突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EDQS089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 244,
+    "gun": "PTR-32",
+    "fullName": "PTR-32突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EDSO089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 245,
+    "gun": "G3",
+    "fullName": "G3战斗步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EDU0089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 246,
+    "gun": "SCAR-H",
+    "fullName": "SCAR-H战斗步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EDV8089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 247,
+    "gun": "AK-12",
+    "fullName": "AK-12突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EE0S089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 248,
+    "gun": "SG552",
+    "fullName": "SG552突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EE20089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 249,
+    "gun": "M7",
+    "fullName": "M7战斗步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EE38089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 250,
+    "gun": "AUG",
+    "fullName": "AUG突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EE4C089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 251,
+    "gun": "M16A4",
+    "fullName": "M16A4突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EECO089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 252,
+    "gun": "K416",
+    "fullName": "K416突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EEDS089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 253,
+    "gun": "AKS-74U",
+    "fullName": "AKS-74U突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EEF4089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 254,
+    "gun": "QBZ95-1",
+    "fullName": "QBZ95-1突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EEG8089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 255,
+    "gun": "AKM",
+    "fullName": "AKM突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EEHC089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 256,
+    "gun": "M4A1",
+    "fullName": "M4A1突击步枪",
+    "category": "步枪",
+    "mode": "全面战场",
+    "code": "6J0EEIS089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 257,
+    "gun": "MK4",
+    "fullName": "MK4冲锋枪",
+    "category": "冲锋枪",
+    "mode": "全面战场",
+    "code": "6J0EEKC089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 258,
+    "gun": "MK4",
+    "fullName": "MK4冲锋枪",
+    "category": "冲锋枪",
+    "mode": "全面战场",
+    "code": "6J0EEL4089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 259,
+    "gun": "QCQ171",
+    "fullName": "QCQ171冲锋枪",
+    "category": "冲锋枪",
+    "mode": "全面战场",
+    "code": "6J0EEM4089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 260,
+    "gun": "MP7",
+    "fullName": "MP7冲锋枪",
+    "category": "冲锋枪",
+    "mode": "全面战场",
+    "code": "6J0EEN8089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 261,
+    "gun": "SR-3M",
+    "fullName": "SR-3M紧凑突击步枪",
+    "category": "冲锋枪",
+    "mode": "全面战场",
+    "code": "6J0EEOG089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 262,
+    "gun": "SMG-45",
+    "fullName": "SMG-45冲锋枪",
+    "category": "冲锋枪",
+    "mode": "全面战场",
+    "code": "6J0EEPC089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 263,
+    "gun": "Vector",
+    "fullName": "Vector冲锋枪",
+    "category": "冲锋枪",
+    "mode": "全面战场",
+    "code": "6J0EEQO089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 264,
+    "gun": "P90",
+    "fullName": "P90冲锋枪",
+    "category": "冲锋枪",
+    "mode": "全面战场",
+    "code": "6J0EERO089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 265,
+    "gun": "S12K",
+    "fullName": "S12K霰弹枪",
+    "category": "霰弹枪",
+    "mode": "全面战场",
+    "code": "6J0EET0089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 266,
+    "gun": "QJB201",
+    "fullName": "QJB201轻机枪",
+    "category": "轻机枪",
+    "mode": "全面战场",
+    "code": "6J0EEU4089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 267,
+    "gun": "M250",
+    "fullName": "M250通用机枪",
+    "category": "轻机枪",
+    "mode": "全面战场",
+    "code": "6J0EEV4089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 268,
+    "gun": "PKM",
+    "fullName": "PKM通用机枪",
+    "category": "轻机枪",
+    "mode": "全面战场",
+    "code": "6J0EF08089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 269,
+    "gun": "杠杆式步枪",
+    "fullName": "杠杆式步枪",
+    "category": "射手步枪",
+    "mode": "全面战场",
+    "code": "6J0EF18089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 270,
+    "gun": "PSG-1",
+    "fullName": "PSG-1射手步枪",
+    "category": "射手步枪",
+    "mode": "全面战场",
+    "code": "6J0EF28089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 271,
+    "gun": "SR-25",
+    "fullName": "SR-25射手步枪",
+    "category": "射手步枪",
+    "mode": "全面战场",
+    "code": "6J0EF38089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 272,
+    "gun": "M14",
+    "fullName": "M14射手步枪",
+    "category": "射手步枪",
+    "mode": "全面战场",
+    "code": "6J0EF4C089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 273,
+    "gun": "AWM",
+    "fullName": "AWM狙击步枪",
+    "category": "狙击枪",
+    "mode": "全面战场",
+    "code": "6J0EF5G089RALUH3HS719",
+    "description": "",
+    "note": ""
+  },
+  {
+    "id": 274,
+    "gun": "G18",
+    "fullName": "G18",
+    "category": "手枪",
+    "mode": "全面战场",
+    "code": "6J0EF70089RALUH3HS719",
+    "description": "",
+    "note": ""
+  }
+]
